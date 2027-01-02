@@ -1,6 +1,6 @@
 services:
   cdn:
-    image: ghcr.io/brain-gaim/cdn:0.0.308
+    image: ghcr.io/brain-gaim/cdn:0.0.309
     container_name: cdn
     restart: unless-stopped
     ports:
